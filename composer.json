@@ -33,7 +33,7 @@
         "guzzlehttp/guzzle": "^7.8.2",
         "guzzlehttp/promises": "^2.0",
         "hwi/oauth-bundle": "^2.0",
-        "phpstan/phpstan": "^2.1",
+        "phpstan/phpstan": "^2.1 <2.4",
         "phpunit/phpunit": "^12.5",
         "rector/rector": "^2.6.7",
         "softspring/account-bundle": "^6.0@dev",
