@@ -4,9 +4,6 @@ namespace Softspring\UserBundle\Model;
 
 use DateTime;
 
-/**
- * Class User.
- */
 abstract class UserInvitation implements UserInvitationInterface
 {
     protected ?UserInterface $inviter = null;
@@ -22,6 +19,21 @@ abstract class UserInvitation implements UserInvitationInterface
     public function __toString(): string
     {
         return "{$this->getId()}";
+    }
+
+    public function getUserIdentifier(): ?string
+    {
+        return $this->getEmail();
+    }
+
+    public function getEmail(): ?string
+    {
+        return $this->email;
+    }
+
+    public function setEmail(?string $email): void
+    {
+        $this->email = $email;
     }
 
     public function getInvitationToken(): ?string
